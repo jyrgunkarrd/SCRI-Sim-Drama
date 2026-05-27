@@ -1,0 +1,297 @@
+Dramatic verb,  simulated nouns. 
+
+Each save fi;e is a generated world (?). World gen defines the parameters of the dice charts used and the contextual history of the world.
+
+
+Stats? 
+
+Moves? 
+
+
+Categories of Actions are Methods.
+
+
+MAKE WAR
+
+With Steel
+With Fire
+
+MAKE PEACE
+
+With Doves
+With Blood 
+
+MAKE A BARGAIN
+
+With Coin
+With Ink
+
+MAKE SONG
+
+With Wind
+With String
+
+MAKE SENSE
+
+With Lamp
+With Veil
+
+MAKE LOVE
+
+With Water
+With Wine
+
+MAKE AN EXIT / MAKE AN ENTRANCE
+
+With Brass
+With Silk
+
+MAKE A CLAIM
+
+With Writ 
+With Glove
+
+MAKE USE 
+
+With Thread
+With Shears
+
+MAKE NOISE 
+
+With Siren
+With Wire 
+
+MAKE A STAND
+
+With Stone
+With Snare
+
+MAKE GROUND
+
+With Track
+With Pole
+
+MAKE READY
+
+Dial
+Switch
+
+MAKE SECRET
+
+With Mirror
+With Smoke
+
+MAKE WHOLE
+
+With Cloth
+With Table
+
+
+Force & Survival 
+    
+    Make War
+        With Fire
+        With Steel
+
+    Make A Stand
+        With Stone
+        With Snare
+
+    Make Whole
+        With Cloth
+        With Table
+
+Movement & Preparedness
+
+    Make An Entrance / Make An Exit
+        With Brass
+        With Silk
+
+    Make Ground
+        With Track
+        With Pole
+
+    Make Ready
+        With Dial
+        With Switch
+
+Objects & Access
+
+    Make A Claim
+        With Writ
+        With Gloves
+
+    Make Use
+        With Thread
+        With Shears
+
+    Make Secret
+        With Mirror
+        With Smoke
+
+Social Pressure
+    
+    Make Noise
+        With Siren
+        With Cable
+
+    Make A Bargain
+        With Coin
+        With Ink
+
+    Make Love
+        With Water
+        With Wine
+
+Understanding & Atmosphere
+   
+    Make Sense
+        With Lamp
+        With Veil
+
+    Make Song
+        With Wind
+        With String        
+
+    Make Peace
+        With Doves
+        With Blood 
+
+...Okay. Let's try to literally recrate the Nick Fury ambusg scene with this framework. 
+
+
+So, arguably, the critical agents within the scene are:
+
+ - Nick
+ - The on board AI of Nick's SUV
+ - The HYDRA agents attacking Nick 
+
+Starting from the point Just after Nick's SUV is rammed and disabled: 
+
+SUV AI - MAKE SENSE WITH LAMP : Uses on board vital monitoring system and X-Ray scan to determine Nick has a broken arm. Warns Nick about the fracture. Recommends anaesthetic injection to Nick. Checks law enforcement communications; warns Nick that, according to DC Metro Dispatch,  there are no cops in the area (leaving the clear implications that Nick's attackers are not cops). 
+
+Nick - MAKE A CLAIM WITH WRIT : Takes the offered anaesthetic injection.
+
+HYDRA Agents - MAKE AN ENTRANCE WITH SILK : Reinforcements arrive disguised as a professional SWAT tactical team (the initial ram would have been MAKE AN ENTRANCE WITH BRASS, IMHO, but we skipped that)
+
+Nick - MAKE USE WITH THREAD : Uses the anaesthetic injection.
+
+HYDRA Agents - MAKE SENSE WITH VEIL : Take up position around the SUV and ready weapons / take aim, while presenting the idea to onlookers that they are police.
+
+Nick - MAKE PEACE WITH DOVES : Instructs the AI to disengafe from the situation. The AI responds that it cannot; the vehicle is disabled.
+
+HYDRA Agents - MAKE WAR WITH FIRE : Open fire on the SUV
+
+SUV AI - MAKE SENSE WITH LAMP : Assesses the damage to the SUV and provides Nick with a variety of visual aids showing him how compromised the vehicle is.
+
+Nick - MAKE PEACE WITH DOVES : While muttering profanity, instructs the AI to reboot the propulsion system of the vehicle.
+
+SUV AI - MAKE USEWITH THREAD : Begins rebooting the propulsion system. 
+
+HYDRA Agents - MAKE WAR WITH FIRE : Sustain fire on the SUV until their ammunition is depleted. 
+
+HYDRA Agents - MAKE USE WITH SHEARS : Deploy a pneumatic breaching device to attack the SUV's driver's side window.
+
+SUV AI - MAKE SENSE WITH LAMP : Warns Nick that the pneumatic breaching device will succeed in destroying the window.
+
+HYDRA Agents - MAKE USE WITH SHEARS : Hammer the window with the breaching device, damaging the window.
+
+SUV AI - MAKE SENSE WITH LAMP : Warns Nick that the window's structural integrity is failing, recommends counter-attacking the HYDRA agents before the window breaks
+
+Nick - MAKE PEACE WITH BLOOD : Nick refuses the recommendation, planning to sacrifice the window in order to give the anaesthetic more time to work, himself time to focus and feint-out the HYDRA Agents
+
+HYDRA Agents - MAKE USE WITH SHEARS : Hammer the window again with the breaching device, nearly destroying it.
+
+SUV AI - MAKE SENSE WITH LAMP : Warns Nick that the window is about to be destroyed.
+
+Nick - MAKE WAR WITH FIRE : Engages the vehicle's counter-offensive system; guns down the attacking HYDRA agents, destroys their SWAT van in case it had anymore toys in it, lays down suppressive fire.
+
+SUV AI - MAKE SENSE WITH LAMP : Informs Nick that the propulsion system is rebooted and online.
+
+Nick - MAKE AN EXIT WITH BRASS : Instructs the AI to engage full acceleration and get them out of the situation. The SUV smashes its way through the impromptu fake police vehicle blockade while Nick continues to lay down suppressive fire, racing down the street with HYDRA agents proceeding to engage in a high speed pusuit. 
+
+
+...HM. I can see there's a bit of ambiguity, at least in my mind, about how to frame some of that (are the HYDRA Agents really making use with shears with the battering ram, or is that more making war with steel?)... and I'm overall not really sure what I think of that. 
+
+But this is much, much closer to conveying a sense of that kind of cinema than a variety of the tactical or card game systems I've been playing around with. 
+
+
+
+Okay  - so what exactly is a character?
+
+A heritage, a collection of connected histories, a temperament, an estate, a network of relationships, a place in a family, a palette of mixed desires and ambitions - with new ones forming constantly and old ones washing away as chaos and circumstance blends existing desires and ambitions
+
+
+Histories
+Temperament
+Estate
+Relationships
+Family
+Goals
+
+
+Hm. Okay; here's the structure I'm thinking of: 
+
+Base roll is 1 die. We're only ever rolling to check for dramatic moments in a high octane setting; someone without any history that matters should mostly be unable to succeed with rare exceptions.
+
+Histories just give various bonuses that add dice to the pool, and some Heritages do as well. 
+
+
+You want matches. 6s are wild, and they explode. So even the completely untalented person can do something seemingly impossible, albeit very rarely.
+
+6s also create Hubris. Rolls are always made against an opposing pool, and Hubris adds 6s to opposing pools for future rolls. Hubris always decrements by after every check, and there would be a pressure relief valva of some kind to let the player drain Hubris. 
+
+1s never match, often advance bad clocks and are locked against being rerolled - but are also create Golden Opportunities
+
+there's a larger overarching clock (I don't know what to call it yet) that winds down over time, eventually causing a dramatic change (maybe an Act clock). Whens 1s are rolled, they start coloring segments of that clock gold. the player can, for any roll, choose to spend all of the gold colored segments at once to add that many 6s to a roll (which behave just like normal 6s, exploding and being wild - except they don't add Hubris). 
+
+
+
+
+How History works for a character: 
+
+ - Determine character's  current age; baseline is from 25 - 90. If a character is over 45 years old, they are assigned military veterancy; the military veterancy table has a 50% chance of outright killing the character before futher generation can occur (to cull older characters and narratively support themes within the game). If a character is over 70 years old, they are assigned health problems; the health problem table has a 50% of outright killing the character before further generation can occur (to cull down the population of senior characters a bit). 
+ - Start at post-secondary training. Post-secondary training may fail for the character, resulting in different training. Context slightly tilts the post-secondary training choice; if post-secondary training fails, context much more heavily influences the alternative training. This training will then result in a career.  
+ - Events happen to characters every 5 years. These events generate History, and are tied to both the context of the character and the career they are in. There's also a wildcard element to the system, with chances for absurdist forks in a person's life.
+ - Characters will discover Passions every 20 years. Passions will develop characters skills independently of their History, with 1 point every 5 years until a skill is capped-out at +3. Passions are powerful, but also have the potential to sort-of block skill growth from Histories (because a History related to a passion will be essentially wasting points on a skills that may already be capped). This system is here to guarantee specialization, so most characters don't feel muddy.
+ - Skills may rust away. For character 45 years or older, a Roswell event will occur; every skill they have that is not associated with a Passion has a 50% chance of rusting away and becoming lost. An identical A Long Time Ago event will happen to characters 70 or older. 
+
+
+
+How character progression works:
+
+ - Characters first gain a point in a Method. This gives them training in the method - +1 die and a reroll.
+ - Characters who gain another point in a Method specialize in a branch. +1 die for that specific branch, stacked with the Method die
+ - Characters who gain a third point in a Method add another die to the Method and gain a second reroll. That Method is now capped for them and can no longer be pushed by training.
+
+
+
+Roots context: 
+
+ - Hottie
+ - Topper
+ - Managed 
+
+Schools:
+
+ - Huron Institute of Absolute Excellence (Dumpster fire college; The High)
+
+    - Secrets of the Experts: Computer Science (-1 to Make Use, roll on side hustle)
+    - Secrets of the Experts: Criminal Law (-1 to Make Sense, roll on side hustle)
+    - Secrets of the Experts: Alien Abductions (-1 to Make Peace, roll of Side Hustle)
+
+    - Drug Dealer (+2 Make A Bargain) - Track tags: Black Market, Direct Sales, Chemist, Tapper, Wildcard
+    - Bodyguard (+2 Make War) - Assassin, Mercenary, Bouncer, Survivalist, Wildcard
+    - Smuggler (+1 Make Ground, +1 Make Secret) - Bootlegger, Con Artist, Scavenger, Arms Dealer, Wildcard 
+
+ - Five Pillars Confessor Academy (The Pillars or The Pill) 
+
+    - Logistics Major (+1 Make Ground) - Order Driver, Order Dispatcher, Order Engineer, Order Conductor, Lost
+    - Command Major (+1 Make Noise) - Order Captain, Order CIC Officer, Order Instructor, Order Foreman, Lost
+    - Book Major (+1 Make Sense) - Order Curator, Order Reader, Order Adjudicator, Order Silencer, Lost
+
+ - Winnipeg School of The Law (Peggy) 
+
+    - Forensics Major (+1 Make Sense) - Detective, Mortician, Crime Scene Investigator, Insurance Actuary, Wildcard
+    - The Peg Athletics League (+1 Make War) - Football, Hockey, Soccer, Basketball, Wildcard
+    - Decorum Major (+1 Make Love) - Lawyer, Paralegal, Court Clerk, Tarot Reader, Wildcard
